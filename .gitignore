@@ -1,1 +1,8 @@
 ignored/
+
+# AI agent tooling (local only, keep out of the public repo)
+AGENTS.md
+.opencode/
+.gemini/
+.claude/
+.cursor/

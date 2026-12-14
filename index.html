@@ -2,29 +2,23 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68QHSCBPXY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-68QHSCBPXY');
-    </script>
+    <script src="assets/js/consent.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
     <title>Rattenbestrijding Groningen | Ecologische & Gifvrije Bestrijding</title>
     <meta name="description" content="Heeft u last van ratten? Rattenbestrijding Groningen biedt gifvrije, discrete en effectieve oplossingen voor particulieren en (agrarische) bedrijven. Bekend met GMP en HACCP.">
-    <meta name="keywords" content="rattenbestrijding Groningen, gifvrije rattenbestrijding, ecologische ongediertebestrijding, RPMV gecertificeerd, HACCP rattenbestrijding, GMP rattenbestrijding, Hoogezand">
-    <link rel="canonical" href="https://rattenbestrijding-groningen.nl/index.html">
+    <link rel="canonical" href="https://rattenbestrijding-groningen.nl/">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="icon" href="assets/images/cropped-logo.png">
     
     <!-- Open Graph for Social Media -->
     <meta property="og:title" content="Rattenbestrijding Groningen | Ecologische & Gifvrije Bestrijding">
     <meta property="og:description" content="Professionele en gifvrije rattenbestrijding in Groningen en omstreken. Wij zijn specialist in thermische detectie en discrete bestrijding.">
-    <meta property="og:image" content="assets/images/cropped-logo.png">
-    <meta property="og:url" content="https://rattenbestrijding-groningen.nl">
+    <meta property="og:image" content="https://rattenbestrijding-groningen.nl/assets/images/cropped-logo.png">
+    <meta property="og:url" content="https://rattenbestrijding-groningen.nl/">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rattenbestrijding Groningen">
+    <meta property="og:locale" content="nl_NL">
 
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -32,17 +26,25 @@
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
       "name": "Rattenbestrijding Groningen",
-      "image": "assets/images/cropped-logo.png",
-      "@id": "",
-      "url": "https://rattenbestrijding-groningen.nl",
+      "image": "https://rattenbestrijding-groningen.nl/assets/images/cropped-logo.png",
+      "@id": "https://rattenbestrijding-groningen.nl/#localbusiness",
+      "url": "https://rattenbestrijding-groningen.nl/",
       "telephone": "+31650667980",
+      "email": "rolf@rattenbestrijding-groningen.nl",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "",
         "addressLocality": "Hoogezand",
         "addressRegion": "Groningen",
-        "postalCode": "",
         "addressCountry": "NL"
+      },
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": 53.1633,
+          "longitude": 6.7575
+        },
+        "geoRadius": "100000"
       },
       "geo": {
         "@type": "GeoCoordinates",
@@ -85,6 +87,7 @@
                     <li><a href="werkwijze-en-kosten.html">Kosten</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
+                <button class="nav-toggle" aria-expanded="false" aria-label="Menu openen">&#9776;</button>
             </nav>
         </div>
     </header>
@@ -95,40 +98,40 @@
                 <div class="hero-content">
                     <h1>Effectieve Rattenbestrijding in Groningen</h1>
                     <p>Wij lossen uw rattenoverlast gericht, discreet en 100% gifvrij op. Specialist in thermische detectie en ecologische beheersing.</p>
-                    <a href="contact.html" class="btn">Vraag nu een inspectie aan</a>
+                    <a href="contact.html" class="btn">Ik kom graag bij u kijken</a>
                 </div>
             </div>
         </section>
         <!-- New Section: Services Overview -->
-        <section id="diensten" style="background-color: #1a1a1a;">
+        <section id="diensten" class="section-dark">
             <div class="container">
-                <h2 style="text-align: center; margin-bottom: 40px;">Onze Specialismen</h2>
+                <h2 class="section-title">Onze Specialismen</h2>
                 <div class="grid">
-                    <a href="agrarische-sector.html" class="card" style="display: block; transition: 0.3s;">
-                        <h3 style="color: var(--accent-color);">Agrarische Sector</h3>
+                    <a href="agrarische-sector.html" class="card card-link">
+                        <h3 class="accent">Agrarische Sector</h3>
                         <p>Bescherming van vee en voeropslag in stallen en boerderijen. 100% gifvrij en veilig.</p>
-                        <span style="color: var(--primary-color); display: block; margin-top: 15px; font-weight: bold;">Lees meer &rarr;</span>
+                        <span class="card-more">Lees meer &rarr;</span>
                     </a>
-                    <a href="bedrijven-en-haccp.html" class="card" style="display: block; transition: 0.3s;">
-                        <h3 style="color: var(--accent-color);">Bedrijven & HACCP</h3>
+                    <a href="bedrijven-en-haccp.html" class="card card-link">
+                        <h3 class="accent">Bedrijven & HACCP</h3>
                         <p>Discrete bestrijding voor industrie en horeca, volledig conform GMP en HACCP normen.</p>
-                        <span style="color: var(--primary-color); display: block; margin-top: 15px; font-weight: bold;">Lees meer &rarr;</span>
+                        <span class="card-more">Lees meer &rarr;</span>
                     </a>
-                    <a href="particulieren.html" class="card" style="display: block; transition: 0.3s;">
-                        <h3 style="color: var(--accent-color);">Particulieren</h3>
+                    <a href="particulieren.html" class="card card-link">
+                        <h3 class="accent">Particulieren</h3>
                         <p>Snel en veilig van ratten in uw tuin of bij uw kippenhok af, zonder risico voor huisdieren.</p>
-                        <span style="color: var(--primary-color); display: block; margin-top: 15px; font-weight: bold;">Lees meer &rarr;</span>
+                        <span class="card-more">Lees meer &rarr;</span>
                     </a>
                 </div>
             </div>
         </section>
 
         <!-- New Section: Target Audience & Standards -->
-        <section id="doelgroep" style="background-color: var(--primary-color); color: white; padding: 40px 0;">
+        <section id="doelgroep" class="section-cta">
             <div class="container">
-                <div style="text-align: center;">
-                    <h2 style="color: white; margin-bottom: 20px;">Voor (agrarische) bedrijven en particulieren</h2>
-                    <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">Of u nu een boerenbedrijf runt, een industrieel pand beheert of overlast ervaart in uw eigen tuin: wij staan voor u klaar. Wij zijn volledig bekend met en werken volgens de <strong>GMP</strong> en <strong>HACCP</strong> voorschriften.</p>
+                <div class="text-center">
+                    <h2>Voor (agrarische) bedrijven en particulieren</h2>
+                    <p class="lead">Of u nu een boerenbedrijf runt, een industrieel pand beheert of overlast ervaart in uw eigen tuin: wij staan voor u klaar. Wij zijn volledig bekend met en werken volgens de <strong>GMP</strong> en <strong>HACCP</strong> voorschriften.</p>
                 </div>
             </div>
         </section>
@@ -152,19 +155,19 @@
             </div>
         </section>
 
-        <section id="ekomille" style="background-color: #2a2a2a;">
+        <section id="ekomille" class="section-card">
             <div class="container">
-                <div style="display: flex; align-items: center; gap: 50px; flex-wrap: wrap-reverse;">
-                    <div style="flex: 1; min-width: 300px;">
-                        <div style="background-color: #1a1a1a; padding: 20px; border-radius: 10px; border: 1px solid var(--primary-color); text-align: center;">
-                            <h3 style="color: var(--primary-color);">Innovatie: Ekomille 1000</h3>
-                            <p style="font-size: 0.9rem; margin-top: 10px;">Praktijk-trial met de <strong>Ekomille 1000</strong> voor continu-beheersing.</p>
+                <div class="split-reverse">
+                    <div class="split-col">
+                        <div class="panel">
+                            <h3>Innovatie: Ekomille 1000</h3>
+                            <p>Praktijk-trial met de <strong>Ekomille 1000</strong> voor continu-beheersing.</p>
                         </div>
                     </div>
-                    <div style="flex: 1; min-width: 300px;">
+                    <div class="split-col">
                         <h2>Optimale Knaagdierbeheersing</h2>
                         <p>Wij testen momenteel de <strong>Ekomille 1000</strong>. Dit is een innovatief, ecologisch vangstsysteem dat ideaal is voor locaties met een hoge hygiënestandaard (HACCP), zoals de voedingsmiddelenindustrie.</p>
-                        <ul style="margin-top: 20px;">
+                        <ul class="check-list">
                             <li>• <strong>Continu Vangstcapaciteit:</strong> Ideaal voor grote populaties.</li>
                             <li>• <strong>Hygiënisch & Veilig:</strong> Voldoet aan moderne standaarden.</li>
                             <li>• <strong>Monitoring:</strong> Direct inzicht in de plaagdruk.</li>
@@ -174,20 +177,20 @@
             </div>
         </section>
 
-        <section id="info" style="background-color: #1a1a1a;">
+        <section id="info" class="section-dark">
             <div class="container">
-                <div style="display: flex; align-items: center; gap: 50px; flex-wrap: wrap;">
-                    <div style="flex: 1; min-width: 300px;">
+                <div class="split">
+                    <div class="split-col">
                         <h2>Ecologische Voordelen</h2>
-                        <ul style="margin-top: 20px;">
-                            <li style="margin-bottom: 10px;">✔ Werkt effectief in het donker</li>
-                            <li style="margin-bottom: 10px;">✔ Volledig gifvrij (IPM-conform)</li>
-                            <li style="margin-bottom: 10px;">✔ Geen risico op secundaire vergiftiging</li>
-                            <li style="margin-bottom: 10px;">✔ Snel en humaan resultaat</li>
+                        <ul class="check-list">
+                            <li>✔ Werkt effectief in het donker</li>
+                            <li>✔ Volledig gifvrij (IPM-conform)</li>
+                            <li>✔ Geen risico op secundaire vergiftiging</li>
+                            <li>✔ Snel en humaan resultaat</li>
                         </ul>
                     </div>
-                    <div style="flex: 1; min-width: 300px;">
-                        <img src="assets/images/Cow-thermal-image-40-percentage-opaque.png" alt="Thermische opname van ratten in een agrarische omgeving" style="border-radius: 10px; border: 1px solid #444;">
+                    <div class="split-col">
+                        <img src="assets/images/Cow-thermal-image-40-percentage-opaque.webp" alt="Thermische opname van ratten in een agrarische omgeving" width="900" height="507" loading="lazy" class="img-rounded">
                     </div>
                 </div>
             </div>
@@ -207,15 +210,16 @@
                 <div class="footer-info">
                     <h4>Gecertificeerd</h4>
                     <p>Aangesloten bij ERaNed en RPMV geregistreerd.</p>
-                    <img src="assets/images/eraned-logo-rond.png" alt="ERaNed logo voor gecertificeerde rattenbestrijding" style="width: 100px; margin-top: 10px;">
+                    <img src="assets/images/eraned-logo-rond.webp" alt="ERaNed logo voor gecertificeerde rattenbestrijding" width="100" height="100" loading="lazy" class="footer-logo">
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a></p>
-                <p style="font-size: 0.8rem; margin-top: 10px; color: var(--text-muted);">Laatst bijgewerkt: 16 mei 2026</p>
+                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a> | <a href="over-mij.html">Over mij</a> | <a href="privacy.html">Privacy</a></p>
+                <p class="footer-date">Laatst bijgewerkt: 14 december 2026</p>
             </div>
         </div>
     </footer>
 
+    <script src="assets/js/nav.js"></script>
 </body>
 </html>

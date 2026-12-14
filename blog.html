@@ -2,16 +2,9 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68QHSCBPXY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-68QHSCBPXY');
-    </script>
+    <script src="assets/js/consent.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
     <title>Blog | Rattenbestrijding Groningen - Ervaringen & Tips</title>
     <meta name="description" content="Lees onze nieuwste blogberichten over rattenbestrijding in Groningen, tips voor preventie en ervaringen uit de praktijk.">
     <link rel="canonical" href="https://rattenbestrijding-groningen.nl/blog.html">
@@ -21,9 +14,11 @@
     <!-- Open Graph for Social Media -->
     <meta property="og:title" content="Blog | Rattenbestrijding Groningen">
     <meta property="og:description" content="Ervaringen en tips over gifvrije rattenbestrijding.">
-    <meta property="og:image" content="assets/images/cropped-logo.png">
+    <meta property="og:image" content="https://rattenbestrijding-groningen.nl/assets/images/cropped-logo.png">
     <meta property="og:url" content="https://rattenbestrijding-groningen.nl/blog.html">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rattenbestrijding Groningen">
+    <meta property="og:locale" content="nl_NL">
 
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -31,14 +26,15 @@
       "@context": "https://schema.org",
       "@type": "Blog",
       "name": "Rattenbestrijding Groningen Blog",
-      "description": "Nieuws en informatie over ecologische rattenbestrijding."
+      "description": "Nieuws en informatie over ecologische rattenbestrijding.",
+      "url": "https://rattenbestrijding-groningen.nl/blog.html",
+      "author": {
+        "@type": "Person",
+        "name": "Rolf van Trigt"
+      }
     }
-    </script>
-    <style>
-        header { position: static !important; }
-    </style>
-</head>
-<body>
+    </script></head>
+<body class="page-blog">
     <header>
         <div class="container">
             <nav>
@@ -56,6 +52,7 @@
                     <li><a href="werkwijze-en-kosten.html">Kosten</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
+                <button class="nav-toggle" aria-expanded="false" aria-label="Menu openen">&#9776;</button>
             </nav>
         </div>
     </header>
@@ -64,74 +61,74 @@
             <div class="container">
                 <h1>Blog & Ervaringen</h1>
                 
-                <article style="margin-top: 40px; background-color: var(--card-bg); padding: 30px; border-radius: 10px; border: 1px solid #333;">
+                <article class="post">
                     <header>
-                        <h2 style="color: var(--primary-color);">Ecologische Balans & ERaNed</h2>
-                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Gepubliceerd op: 24 mei 2026 door Rolf van Trigt</p>
+                        <h2>Ecologische Balans & ERaNed</h2>
+                        <p class="post-meta">Gepubliceerd op: 24 mei 2026 door Rolf van Trigt</p>
                     </header>
                     
-                    <div class="article-content" style="line-height: 1.7;">
+                    <div class="article-content">
                         <p>Tijdens mijn nachtelijke rondes met de warmtebeeldcamera zie ik in stallen en tuinen vaak pas echt hoe snel de balans op een erf verstoord kan raken. We willen geen ratten die ziektes verspreiden of kabels doorknagen, maar we willen ook niet dat de boel vol ligt met gif. Dat is de kern van mijn werk en de reden waarom ik me bij <strong>ERaNed</strong> (Ecologische Rattenschutters Nederland) heb aangesloten.</p>
                         
-                        <h3 style="margin-top: 25px; color: var(--accent-color);">Wat is ERaNed?</h3>
-                        <p>Lid zijn van ERaNed is voor mij een kwaliteitskeurmerk. Het is een groep professionals die kiest for een aanpak zonder rodenticiden (rattengif). We delen kennis over de nieuwste technieken, van PCP-buksen tot geavanceerde detectiemethoden. Het doel is simpel: effectieve bestrijding zonder nevenschade aan uilen, roofdieren of huisdieren.</p>
+                        <h3>Wat is ERaNed?</h3>
+                        <p>Lid zijn van ERaNed is voor mij een kwaliteitskeurmerk. Het is een groep professionals die kiest voor een aanpak zonder rodenticiden (rattengif). We delen kennis over de nieuwste technieken, van PCP-buksen tot geavanceerde detectiemethoden. Het doel is simpel: effectieve bestrijding zonder nevenschade aan uilen, roofdieren of huisdieren.</p>
                         
-                        <p style="margin-top: 25px;">Heeft u vragen over een gifvrije aanpak op uw terrein? Neem gerust contact op voor een nuchter advies.</p>
+                        <p>Heeft u vragen over een gifvrije aanpak op uw terrein? Neem gerust contact op voor een nuchter advies.</p>
                         
-                        <p style="margin-top: 20px; font-weight: bold;">Rolf van Trigt</p>
-                        <p style="font-style: italic;">Rattenbestrijding Groningen</p>
+                        <p class="post-sign">Rolf van Trigt</p>
+                        <p>Rattenbestrijding Groningen</p>
                     </div>
                 </article>
 
-                <article style="margin-top: 40px; background-color: var(--card-bg); padding: 30px; border-radius: 10px; border: 1px solid #333;">
+                <article class="post">
                     <header>
-                        <h2 style="color: var(--primary-color);">De Realiteit van Certificering</h2>
-                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Gepubliceerd op: 22 mei 2026 door Rolf van Trigt</p>
+                        <h2>De Realiteit van Certificering</h2>
+                        <p class="post-meta">Gepubliceerd op: 22 mei 2026 door Rolf van Trigt</p>
                     </header>
                     
-                    <div class="article-content" style="line-height: 1.7;">
+                    <div class="article-content">
 
                         <p>De opleiding tot bestrijdingstechnicus; nodig voor een <strong>RPMV-registratie</strong> is pittig, en dat is maar goed ook. Sinds de wetgeving in 2023 (IPM-knaagdierbeheersing) is aangescherpt, wordt er veel van een bestrijder gevraagd. Ik heb mijn certificering uiteraard wel. Je moet namelijk niet alleen weten hoe je een populatie beheerst, maar vooral een expert zijn in preventie en habitat management. Dat betekent uren studie, examens en praktijkexamen.</p>
                         
-                        <p style="margin-top: 20px";>Om bestrijding met een PCP buks met warmtebeeld te kunnen doen heb ik aanvullende opleiding gevolgd bij Lestrix en Rattenschutters. Voor de algemene kennis met betrekking tot faunabeheer en omgang met geweren heb ik de opleiding “Faunabeheer en jacht” gevolgd.</p>
+                        <p>Om bestrijding met een PCP buks met warmtebeeld te kunnen doen heb ik aanvullende opleiding gevolgd bij Lestrix en Rattenschutters. Voor de algemene kennis met betrekking tot faunabeheer en omgang met geweren heb ik de opleiding “Faunabeheer en jacht” gevolgd.</p>
 
-                        <p style="margin-top: 20px";>Kost dat veel tijd en moeite? Ja. Maar is het nodig? <strong>Absoluut.</strong></p>
+                        <p>Kost dat veel tijd en moeite? Ja. Maar is het nodig? <strong>Absoluut.</strong></p>
 
-                        <h3 style="margin-top: 25px; color: var(--accent-color);">Samenwerking & Advies</h3>
-                        <p>In de wereld van plaagdierbeheersing staan we samen sterker. Ik werk nauw samen met partners zoals <a href="https://www.norvegicus.nl/" target="_blank" rel="noopener" style="color: var(--primary-color); text-decoration: underline;">Norvegicus.nl</a>. Door kennis te delen en regelmatig advies bij elkaar in te winnen, blijven we scherp en kunnen we de meest complexe uitdagingen aan. Deze kruisbestuiving zorgt voor een nog hogere kwaliteit van dienstverlening for mijn klanten.</p>
+                        <h3>Samenwerking & Advies</h3>
+                        <p>In de wereld van plaagdierbeheersing staan we samen sterker. Ik werk nauw samen met partners zoals <a href="https://www.norvegicus.nl/" target="_blank" rel="noopener" class="link-underline">Norvegicus.nl</a>. Door kennis te delen en regelmatig advies bij elkaar in te winnen, blijven we scherp en kunnen we de meest complexe uitdagingen aan. Deze kruisbestuiving zorgt voor een nog hogere kwaliteit van dienstverlening voor mijn klanten.</p>
 
-                        <h3 style="margin-top: 25px; color: var(--accent-color);">Kwaliteit boven alles</h3>
+                        <h3>Kwaliteit boven alles</h3>
                         <p>In de agrarische sector en de voedingsmiddelenindustrie (HACCP) kun je je geen fouten veroorloven. Dan zoek je geen tijdelijke oplossing met wat gif, maar een professional die begrijpt hoe een plaag ontstaat. Door de certificering dwingen we onszelf om verder te kijken: waarom zijn die ratten hier en hoe houden we ze structureel buiten? Dat is een duurzame investering in uw bedrijf of erf.</p>
                         
-                        <p style="margin-top: 20px; font-weight: bold;">Rolf van Trigt</p>
-                        <p style="font-style: italic;">Rattenbestrijding Groningen</p>
+                        <p class="post-sign">Rolf van Trigt</p>
+                        <p>Rattenbestrijding Groningen</p>
                     </div>
                 </article>
 
-                <article style="margin-top: 40px; background-color: var(--card-bg); padding: 30px; border-radius: 10px; border: 1px solid #333;">
+                <article class="post">
                     <header>
-                        <h2 style="color: var(--primary-color);">De Bruine Rat: Een reëel risico voor uw erf</h2>
-                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Gepubliceerd op: 16 mei 2026 door Rolf van Trigt</p>
+                        <h2>De Bruine Rat: Een reëel risico voor uw erf</h2>
+                        <p class="post-meta">Gepubliceerd op: 16 mei 2026 door Rolf van Trigt</p>
                     </header>
                     
-                    <div class="article-content" style="line-height: 1.7;">
+                    <div class="article-content">
                         <p>De bruine rat (<em>Rattus norvegicus</em>) is meer dan alleen een lastig dier; het is een reëel risico voor de hygiëne en veiligheid in uw omgeving. Hoewel een paar ratten misschien alleen een 'ongemak' lijken, kan hun aanwezigheid flinke gevolgen hebben voor de volksgezondheid en uw eigendommen.</p>
                         
-                        <h3 style="margin-top: 25px; color: var(--accent-color);">Gezondheid en hygiëne</h3>
+                        <h3>Gezondheid en hygiëne</h3>
                         <p>Ratten zijn dragers van verschillende ziekteverwekkers. Denk aan <strong>leptospirose (de ziekte van Weil)</strong>, <strong>salmonella</strong> en het <strong>hantavirus</strong>. Besmetting gebeurt vaak via urine en uitwerpselen op plekken waar voedsel wordt opgeslagen of waar mensen en vee komen. In de horeca en agrarische sector is dit een risico dat direct aangepakt moet worden.</p>
                         
-                        <h3 style="margin-top: 25px; color: var(--accent-color);">Schade aan installaties</h3>
+                        <h3>Schade aan installaties</h3>
                         <p>Ratten moeten constant knagen om hun tanden kort te houden. Dat doen ze helaas ook aan uw eigendommen:</p>
-                        <ul style="margin: 20px 0; padding-left: 20px;">
-                            <li>• <strong>Knaagschade aan isolatie:</strong> Dit zorgt for onnodig warmteverlies en hoge kosten.</li>
-                            <li>• <strong>Elektra en brandgevaar:</strong> Doorgeknaagde kabels zijn een bekende oorzaak van brand in stallen and schuren.</li>
+                        <ul>
+                            <li>• <strong>Knaagschade aan isolatie:</strong> Dit zorgt voor onnodig warmteverlies en hoge kosten.</li>
+                            <li>• <strong>Elektra en brandgevaar:</strong> Doorgeknaagde kabels zijn een bekende oorzaak van brand in stallen en schuren.</li>
                             <li>• <strong>Voerbederf:</strong> Ratten eten niet alleen uw voer op, ze bevuilen ook de rest van de voorraad, wat tot grote verliezen leidt.</li>
                         </ul>
                         
-                        <h3 style="margin-top: 25px; color: var(--accent-color);">Directe actie voorkomt grotere problemen</h3>
+                        <h3>Directe actie voorkomt grotere problemen</h3>
                         <p>Ratten planten zich razendsnel voort. Bij de eerste signalen niet ingrijpen betekent vaak dat het probleem binnen enkele maanden onbeheersbaar wordt. Een professionele, gifvrije aanpak zorgt ervoor dat u direct resultaat ziet, zonder de risico's van rondslingerend gif of dode ratten op onbereikbare plekken.</p>
                         
-                        <p style="margin-top: 25px;">Vermoedt u ratten op uw terrein? Wacht niet tot de schade zichtbaar is, maar laat een inspectie uitvoeren.</p>
+                        <p>Vermoedt u ratten op uw terrein? Wacht niet tot de schade zichtbaar is, maar laat een inspectie uitvoeren.</p>
                     </div>
                 </article>
 
@@ -151,14 +148,15 @@
                 <div class="footer-info">
                     <h4>Gecertificeerd</h4>
                     <p>Aangesloten bij ERaNed en RPMV geregistreerd.</p>
-                    <img src="assets/images/eraned-logo-rond.png" alt="ERaNed logo voor gecertificeerde rattenbestrijding" style="width: 100px; margin-top: 10px;">
+                    <img src="assets/images/eraned-logo-rond.webp" alt="ERaNed logo voor gecertificeerde rattenbestrijding" width="100" height="100" loading="lazy" class="footer-logo">
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a></p>
-                <p style="font-size: 0.8rem; margin-top: 10px; color: var(--text-muted);">Laatst bijgewerkt: 16 mei 2026</p>
+                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a> | <a href="over-mij.html">Over mij</a> | <a href="privacy.html">Privacy</a></p>
+                <p class="footer-date">Laatst bijgewerkt: 14 december 2026</p>
             </div>
         </div>
     </footer>
+    <script src="assets/js/nav.js"></script>
 </body>
 </html>

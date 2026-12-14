@@ -2,20 +2,23 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68QHSCBPXY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-68QHSCBPXY');
-    </script>
+    <script src="assets/js/consent.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
     <title>Werkwijze & Kosten | Duidelijke Prijzen voor Rattenbestrijding</title>
     <meta name="description" content="Transparante werkwijze en eerlijke kosten voor rattenbestrijding in Groningen. Van inspectie tot nazorg, 100% gifvrij en effectief.">
+    <link rel="canonical" href="https://rattenbestrijding-groningen.nl/werkwijze-en-kosten.html">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="icon" href="assets/images/cropped-logo.png">
+
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="Werkwijze & Kosten | Duidelijke Prijzen voor Rattenbestrijding">
+    <meta property="og:description" content="Transparante werkwijze en eerlijke kosten voor rattenbestrijding in Groningen. Van inspectie tot nazorg, 100% gifvrij en effectief.">
+    <meta property="og:image" content="https://rattenbestrijding-groningen.nl/assets/images/cropped-logo.png">
+    <meta property="og:url" content="https://rattenbestrijding-groningen.nl/werkwijze-en-kosten.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rattenbestrijding Groningen">
+    <meta property="og:locale" content="nl_NL">
 
     <!-- Schema.org FAQ Markup -->
     <script type="application/ld+json">
@@ -68,7 +71,7 @@
                     <img src="assets/images/cropped-logo.png" alt="Rattenbestrijding Groningen Logo">
                     <span>Rattenbestrijding Groningen</span>
                 </a>
-                                <ul class="nav-links">
+                <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="agrarische-sector.html">Agrarisch</a></li>
                     <li><a href="bedrijven-en-haccp.html">Zakelijk</a></li>
@@ -78,6 +81,7 @@
                     <li><a href="werkwijze-en-kosten.html" class="active">Kosten</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
+                <button class="nav-toggle" aria-expanded="false" aria-label="Menu openen">&#9776;</button>
             </nav>
         </div>
     </header>
@@ -86,7 +90,7 @@
         <section>
             <div class="container">
                 <h1>Werkwijze & Kosten</h1>
-                <p style="margin-top: 10px; color: var(--text-muted);">Transparante aanpak en duidelijke prijzen voor een effectieve oplossing.</p>
+                <p class="page-intro">Transparante aanpak en duidelijke prijzen voor een effectieve oplossing.</p>
 
                 <div class="grid">
                     <div class="card">
@@ -103,42 +107,42 @@
                     </div>
                 </div>
 
-                <div style="margin-top: 60px; background-color: var(--card-bg); padding: 40px; border-radius: 10px; border: 1px solid var(--primary-color);">
-                    <h2 style="margin-bottom: 20px;">Kostenindicatie</h2>
-                    <p style="margin-bottom: 20px;">Een standaard eerste bezoek inclusief actie van 2 uur bestaat uit:</p>
-                    <div style="display: flex; justify-content: space-between; margin-bottom: 10px; border-bottom: 1px solid #444; padding-bottom: 10px;">
+                <div class="price-box">
+                    <h2>Kostenindicatie</h2>
+                    <p>Een standaard eerste bezoek inclusief actie van 2 uur bestaat uit:</p>
+                    <div class="price-row">
                         <span>Voorrijkosten (tot 100 km) & Voorbespreking</span>
                         <span>€ 75,00</span>
                     </div>
-                    <div style="display: flex; justify-content: space-between; margin-bottom: 10px; border-bottom: 1px solid #444; padding-bottom: 10px;">
+                    <div class="price-row">
                         <span>Uitvoering (2 uur × € 40,00)</span>
                         <span>€ 80,00</span>
                     </div>
-                    <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem; color: var(--primary-color); padding-top: 10px;">
+                    <div class="price-total">
                         <span>Totaal (excl. 21% BTW)</span>
                         <span>€ 155,00</span>
                     </div>
-                    <p style="margin-top: 20px; font-size: 0.9rem; color: var(--text-muted);">* Nabehandelingen worden indien nodig in overleg ingepland.</p>
+                    <p class="price-note">* Nabehandelingen worden indien nodig in overleg ingepland.</p>
                 </div>
 
                 <!-- FAQ Section for GEO -->
-                <div style="margin-top: 60px;">
-                    <h2 style="margin-bottom: 30px; text-align: center;">Veelgestelde Vragen (FAQ)</h2>
-                    <div style="max-width: 800px; margin: 0 auto;">
-                        <div style="margin-bottom: 30px;">
-                            <h3 style="color: var(--primary-color); font-size: 1.3rem;">Wat kost rattenbestrijding in Groningen?</h3>
+                <div class="faq">
+                    <h2>Veelgestelde Vragen (FAQ)</h2>
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <h3>Wat kost rattenbestrijding in Groningen?</h3>
                             <p>Een standaard eerste bezoek voor rattenbestrijding kost <strong>€ 155,00 exclusief BTW</strong>. Dit is een all-in tarief voor inspectie en 2 uur actieve bestrijding.</p>
                         </div>
-                        <div style="margin-bottom: 30px;">
-                            <h3 style="color: var(--primary-color); font-size: 1.3rem;">Waarom kiezen voor gifvrije rattenbestrijding?</h3>
+                        <div class="faq-item">
+                            <h3>Waarom kiezen voor gifvrije rattenbestrijding?</h3>
                             <p>Het is de meest duurzame methode. U heeft geen last van dode ratten in muren of plafonds die gaan stinken, en er is <strong>geen enkel risico voor uw honden, katten of vee</strong>.</p>
                         </div>
-                        <div style="margin-bottom: 30px;">
-                            <h3 style="color: var(--primary-color); font-size: 1.3rem;">Hoe lang duurt een gemiddelde behandeling?</h3>
+                        <div class="faq-item">
+                            <h3>Hoe lang duurt een gemiddelde behandeling?</h3>
                             <p>De meeste sessies duren <strong>2 uur</strong>. In deze tijd kunnen we een populatie vaak al aanzienlijk reduceren of zelfs volledig elimineren, afhankelijk van de grootte.</p>
                         </div>
-                        <div style="margin-bottom: 30px;">
-                            <h3 style="color: var(--primary-color); font-size: 1.3rem;">Is jullie methode geschikt voor bedrijven met HACCP of GMP?</h3>
+                        <div class="faq-item">
+                            <h3>Is jullie methode geschikt voor bedrijven met HACCP of GMP?</h3>
                             <p>Absoluut. Omdat we geen gif gebruiken, voldoet onze werkwijze aan de strengste eisen van de <strong>voedingsmiddelenindustrie (HACCP)</strong> en agrarische kwaliteitsnormen.</p>
                         </div>
                     </div>
@@ -151,19 +155,25 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-info">
-                    <h4>Rattenbestrijding Groningen</h4>
-                    <p>Telefoon: <a href="tel:0650667980">06 50667980</a></p>
+                    <h4>Contactgegevens</h4>
+                    <p><strong>Rattenbestrijding Groningen</strong></p>
+                    <p>Hoogezand, Groningen</p>
+                    <p>Tel: <a href="tel:0650667980">06 50667980</a></p>
                     <p>Email: <a href="mailto:rolf@rattenbestrijding-groningen.nl">rolf@rattenbestrijding-groningen.nl</a></p>
                 </div>
-                <div class="footer-info" style="text-align: right;">
-                    <img src="assets/images/eraned-logo-rond.png" alt="ERaNed Logo" style="width: 80px; display: inline-block;">
+                <div class="footer-info">
+                    <h4>Gecertificeerd</h4>
+                    <p>Aangesloten bij ERaNed en RPMV geregistreerd.</p>
+                    <img src="assets/images/eraned-logo-rond.webp" alt="ERaNed logo voor gecertificeerde rattenbestrijding" width="100" height="100" loading="lazy" class="footer-logo">
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Rattenbestrijding-Groningen.nl</p>
+                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a> | <a href="over-mij.html">Over mij</a> | <a href="privacy.html">Privacy</a></p>
+                <p class="footer-date">Laatst bijgewerkt: 14 december 2026</p>
             </div>
         </div>
     </footer>
 
+    <script src="assets/js/nav.js"></script>
 </body>
 </html>

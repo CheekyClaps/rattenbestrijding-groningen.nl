@@ -2,16 +2,9 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68QHSCBPXY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-68QHSCBPXY');
-    </script>
+    <script src="assets/js/consent.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
     <title>Over Mij | Rolf van Trigt - Uw Rattenschutter in Groningen</title>
     <meta name="description" content="Maak kennis met Rolf van Trigt, RPMV-gecertificeerd ongediertebestrijder. Specialist in gifvrije rattenbestrijding met de Ratslag-methode in Groningen.">
     <link rel="canonical" href="https://rattenbestrijding-groningen.nl/over-mij.html">
@@ -21,9 +14,11 @@
     <!-- Open Graph for Social Media -->
     <meta property="og:title" content="Over Mij | Rolf van Trigt - Uw Rattenschutter">
     <meta property="og:description" content="Rolf van Trigt is uw specialist in gifvrije rattenbestrijding in Groningen. RPMV-gecertificeerd.">
-    <meta property="og:image" content="assets/images/Rattenschutter-rolf-vooraanzicht.jpeg">
+    <meta property="og:image" content="https://rattenbestrijding-groningen.nl/assets/images/Rattenschutter-rolf-vooraanzicht.jpeg">
     <meta property="og:url" content="https://rattenbestrijding-groningen.nl/over-mij.html">
     <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Rattenbestrijding Groningen">
+    <meta property="og:locale" content="nl_NL">
 
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -51,7 +46,7 @@
                     <img src="assets/images/cropped-logo.png" alt="Rattenbestrijding Groningen Logo">
                     <span>Rattenbestrijding Groningen</span>
                 </a>
-                                <ul class="nav-links">
+                <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="agrarische-sector.html">Agrarisch</a></li>
                     <li><a href="bedrijven-en-haccp.html">Zakelijk</a></li>
@@ -61,6 +56,7 @@
                     <li><a href="werkwijze-en-kosten.html">Kosten</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
+                <button class="nav-toggle" aria-expanded="false" aria-label="Menu openen">&#9776;</button>
             </nav>
         </div>
     </header>
@@ -69,11 +65,11 @@
         <section>
             <div class="container">
                 <h1>Over mij</h1>
-                <div style="display: flex; gap: 40px; margin-top: 40px; flex-wrap: wrap;">
-                    <div style="flex: 1; min-width: 300px;">
-                        <img src="assets/images/Rattenschutter-rolf-vooraanzicht.jpeg" alt="Rattenschutter Rolf" style="border-radius: 10px; width: 100%;">
+                <div class="split-tight">
+                    <div class="split-col">
+                        <img src="assets/images/Rattenschutter-rolf-vooraanzicht.jpeg" alt="Rattenschutter Rolf van Trigt in de veldkleding" width="1200" height="900" loading="lazy" class="img-full">
                     </div>
-                    <div style="flex: 2; min-width: 300px;">
+                    <div class="split-col-wide">
                         <p>Mijn naam is Rolf van Trigt. Hoewel ik nog werkzaam ben in de gezondheidszorg, heeft mijn pad me geleid naar het vak van professioneel rattenschutter.</p>
                         <br>
                         <p>Het begon allemaal met een brutale rat bij ons eigen kippenhok die voor overlast en schade zorgde. Toen traditionele vangmethodes en klemmen niet werkten, ontdekte ik de <strong>Ratslag methode</strong>: het bestrijden van ratten met een luchtbuks onder beheerste omstandigheden. Dit bleek de oplossing: een snelle dood voor de rat en geen nevenschade.</p>
@@ -82,7 +78,7 @@
                         <br>
                         <h3>Mijn specialiteit</h3>
                         <p>Ik focus me op de bestrijding van ratten met een professioneel PCP gewer en thermische nachtzichtapparatuur. De voordelen zijn duidelijk:</p>
-                        <ul style="margin: 20px 0; padding-left: 20px;">
+                        <ul class="bullet-list">
                             <li>• Onmiddellijke dood zonder lijden.</li>
                             <li>• Geen gebruik van schadelijk gif (IPM-conform).</li>
                             <li>• Snel resultaat: in twee uur kunnen tientallen ratten worden bestreden.</li>
@@ -108,15 +104,16 @@
                 <div class="footer-info">
                     <h4>Gecertificeerd</h4>
                     <p>Aangesloten bij ERaNed en RPMV geregistreerd.</p>
-                    <img src="assets/images/eraned-logo-rond.png" alt="ERaNed logo voor gecertificeerde rattenbestrijding" style="width: 100px; margin-top: 10px;">
+                    <img src="assets/images/eraned-logo-rond.webp" alt="ERaNed logo voor gecertificeerde rattenbestrijding" width="100" height="100" loading="lazy" class="footer-logo">
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a></p>
-                <p style="font-size: 0.8rem; margin-top: 10px; color: var(--text-muted);">Laatst bijgewerkt: 16 mei 2026</p>
+                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a> | <a href="over-mij.html">Over mij</a> | <a href="privacy.html">Privacy</a></p>
+                <p class="footer-date">Laatst bijgewerkt: 14 december 2026</p>
             </div>
         </div>
     </footer>
 
+    <script src="assets/js/nav.js"></script>
 </body>
 </html>

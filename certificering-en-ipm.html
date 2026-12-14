@@ -2,16 +2,9 @@
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68QHSCBPXY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-68QHSCBPXY');
-    </script>
+    <script src="assets/js/consent.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1a1a1a">
     <title>RPMV Certificering & IPM Advies | Professionele Rattenbestrijding</title>
     <meta name="description" content="Rolf van Trigt is RPMV-gecertificeerd en specialist in IPM (Integrated Pest Management). Wij adviseren over preventie en gifvrije bestrijding volgens de wetgeving van 2023.">
     <link rel="canonical" href="https://rattenbestrijding-groningen.nl/certificering-en-ipm.html">
@@ -21,9 +14,11 @@
     <!-- Open Graph for Social Media -->
     <meta property="og:title" content="RPMV Certificering & IPM Advies | Professionele Rattenbestrijding">
     <meta property="og:description" content="Gecertificeerde expertise in moderne en gifvrije knaagdierbeheersing volgens IPM-richtlijnen.">
-    <meta property="og:image" content="assets/images/eraned-logo-rond.png">
+    <meta property="og:image" content="https://rattenbestrijding-groningen.nl/assets/images/cropped-logo.png">
     <meta property="og:url" content="https://rattenbestrijding-groningen.nl/certificering-en-ipm.html">
     <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Rattenbestrijding Groningen">
+    <meta property="og:locale" content="nl_NL">
 
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -58,7 +53,7 @@
                     <img src="assets/images/cropped-logo.png" alt="Rattenbestrijding Groningen Logo">
                     <span>Rattenbestrijding Groningen</span>
                 </a>
-                                <ul class="nav-links">
+                <ul class="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="agrarische-sector.html">Agrarisch</a></li>
                     <li><a href="bedrijven-en-haccp.html">Zakelijk</a></li>
@@ -68,6 +63,7 @@
                     <li><a href="werkwijze-en-kosten.html">Kosten</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
+                <button class="nav-toggle" aria-expanded="false" aria-label="Menu openen">&#9776;</button>
             </nav>
         </div>
     </header>
@@ -76,19 +72,19 @@
         <section>
             <div class="container">
                 <h1>RPMV Certificering & IPM Advies</h1>
-                <p style="margin-top: 10px; color: var(--text-muted);">Gecertificeerde expertise in moderne knaagdierbeheersing.</p>
+                <p class="page-intro">Gecertificeerde expertise in moderne knaagdierbeheersing.</p>
 
-                <div style="display: flex; gap: 50px; margin-top: 40px; flex-wrap: wrap; align-items: center;">
-                    <div style="flex: 1; min-width: 300px;">
-                        <img src="assets/images/eraned-logo-rond.png" alt="ERaNed Logo" style="max-width: 250px; margin: 0 auto; display: block;">
+                <div class="split-centered">
+                    <div class="split-col">
+                        <img src="assets/images/eraned-logo-rond.webp" alt="ERaNed logo van de brancheorganisatie voor ecologische rattenbestrijding" width="250" height="250" loading="lazy" class="cert-logo">
                     </div>
-                    <div style="flex: 2; min-width: 300px;">
+                    <div class="split-col-wide">
                         <h2>Geregistreerd Vakmanschap</h2>
                         <p>Ik ben een van de weinige professionals in Nederland die volledig <strong>RPMV-gecertificeerd</strong> is (Register Plaagdierbeheersing, Milieu en Veiligheid). Dit betekent dat ik niet alleen bevoegd ben om ratten te bestrijden, maar dat ik u ook officieel mag adviseren over preventieve methoden volgens de strenge wetgeving die sinds 2023 van kracht is.</p>
                         <br>
                         <h3>Mijn visie op IPM</h3>
                         <p><strong>Integrated Pest Management (IPM)</strong>, of Geïntegreerde Plaagdierbeheersing, is voor mij de standaard. Ik leg de nadruk op een duurzame aanpak waarbij preventie altijd voorop staat. Het gebruik van gif (biociden) zie ik echt als de allerlaatste stap. Samen met u kijk ik eerst naar:</p>
-                        <ul style="margin: 20px 0; padding-left: 20px;">
+                        <ul class="bullet-list">
                             <li>• <strong>Habitat management:</strong> Hoe maken we uw omgeving onaantrekkelijk voor ratten?</li>
                             <li>• <strong>Wering:</strong> Hoe sluiten we gaten en kieren bouwkundig af?</li>
                             <li>• <strong>Hygiëne:</strong> Hoe zorgen we dat voedselbronnen onbereikbaar worden?</li>
@@ -97,7 +93,7 @@
                     </div>
                 </div>
 
-                <div class="grid" style="margin-top: 60px;">
+                <div class="grid grid-section">
                     <div class="card">
                         <h3>Mijn Preventie-Advies</h3>
                         <p>Als gecertificeerd adviseur kan ik een officieel beheersplan voor u opstellen. Dit plan is vaak verplicht voor bedrijven en agrariërs om te voldoen aan de huidige regelgeving en helpt u verdere overlast te voorkomen.</p>
@@ -108,7 +104,7 @@
                     </div>
                     <div class="card">
                         <h3>Samen Sterker</h3>
-                        <p>Ik geloof in samenwerking. Voor specialistisch advies en complexe vraagstukken spar ik regelmatig met <a href="https://www.norvegicus.nl/" target="_blank" rel="noopener" style="color: var(--primary-color); text-decoration: underline;">Norvegicus.nl</a>. Zo bent u altijd verzekerd van de meest actuele kennis en een professionele aanpak.</p>
+                        <p>Ik geloof in samenwerking. Voor specialistisch advies en complexe vraagstukken spar ik regelmatig met <a href="https://www.norvegicus.nl/" target="_blank" rel="noopener" class="link-underline">Norvegicus.nl</a>. Zo bent u altijd verzekerd van de meest actuele kennis en een professionele aanpak.</p>
                     </div>
                     <div class="card">
                         <h3>Duurzame Oplossingen</h3>
@@ -132,15 +128,16 @@
                 <div class="footer-info">
                     <h4>Gecertificeerd</h4>
                     <p>Aangesloten bij ERaNed en RPMV geregistreerd.</p>
-                    <img src="assets/images/eraned-logo-rond.png" alt="ERaNed logo voor gecertificeerde rattenbestrijding" style="width: 100px; margin-top: 10px;">
+                    <img src="assets/images/eraned-logo-rond.webp" alt="ERaNed logo voor gecertificeerde rattenbestrijding" width="100" height="100" loading="lazy" class="footer-logo">
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a></p>
-                <p style="font-size: 0.8rem; margin-top: 10px; color: var(--text-muted);">Laatst bijgewerkt: 16 mei 2026</p>
+                <p>&copy; 2026 Rattenbestrijding-Groningen.nl | <a href="blog.html">Blog</a> | <a href="over-mij.html">Over mij</a> | <a href="privacy.html">Privacy</a></p>
+                <p class="footer-date">Laatst bijgewerkt: 14 december 2026</p>
             </div>
         </div>
     </footer>
 
+    <script src="assets/js/nav.js"></script>
 </body>
 </html>
