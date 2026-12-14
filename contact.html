@@ -78,32 +78,6 @@
                 </div>
             </div>
         </section>
-        <section>
-            <div class="container">
-                <h2 class="section-title">Of stuur een bericht</h2>
-                <!-- TODO: vervang YOUR_FORM_ID door jullie Formspree-endpoint (formspree.io) -->
-                <form class="contact-form card" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-                    <div class="form-field">
-                        <label for="naam">Naam</label>
-                        <input type="text" id="naam" name="naam" required>
-                    </div>
-                    <div class="form-field">
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-field">
-                        <label for="telefoon">Telefoon (optioneel)</label>
-                        <input type="tel" id="telefoon" name="telefoon">
-                    </div>
-                    <div class="form-field">
-                        <label for="bericht">Bericht</label>
-                        <textarea id="bericht" name="bericht" rows="5" required></textarea>
-                    </div>
-                    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <button type="submit" class="btn">Verstuur bericht</button>
-                </form>
-            </div>
-        </section>
     </main>
     <footer>
         <div class="container">
@@ -128,6 +102,5 @@
         </div>
     </footer>
     <script src="assets/js/nav.js"></script>
-    <script src="assets/js/contact.js" defer></script>
 </body>
 </html>

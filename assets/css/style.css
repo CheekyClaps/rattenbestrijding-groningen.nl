@@ -480,44 +480,6 @@ body.page-blog header {
     min-height: 300px;
 }
 
-/* Contact form */
-.contact-form {
-    max-width: 700px;
-    margin: 40px auto 0;
-}
-
-.form-field {
-    margin-bottom: 20px;
-}
-
-.form-field label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
-}
-
-.form-field input,
-.form-field textarea {
-    width: 100%;
-    padding: 12px;
-    border-radius: 5px;
-    border: 1px solid #444;
-    background-color: #1a1a1a;
-    color: var(--text-color);
-    font-family: inherit;
-    font-size: 1rem;
-}
-
-.form-field input:focus,
-.form-field textarea:focus {
-    outline: 2px solid var(--primary-color);
-    border-color: var(--primary-color);
-}
-
-.contact-form .hp {
-    display: none;
-}
-
 /* Cookie banner */
 .cookie-banner {
     position: fixed;
